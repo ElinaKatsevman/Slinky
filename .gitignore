@@ -1,0 +1,14 @@
+# Firebase
+.firebase/
+*-debug.log
+
+# Node
+node_modules/
+
+# Local Claude Code settings
+.claude/settings.local.json
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
