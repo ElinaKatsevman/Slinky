@@ -47,6 +47,7 @@ export async function saveScore(name, score) {
 export async function getTopScores(n = 10) {
   const { db, fs } = await withTimeout(getDb());
   const q = fs.query(fs.collection(db, 'scores'), fs.orderBy('score', 'desc'), fs.limit(n));
-  const snap = await withTimeout(fs.getDocs(q));
+  // From the server only: never show a local, not-yet-confirmed (possibly rejected) score.
+  const snap = await withTimeout(fs.getDocsFromServer(q));
   return snap.docs.map((d) => ({ id: d.id, ...d.data() }));
 }
