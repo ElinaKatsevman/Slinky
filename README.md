@@ -1,7 +1,7 @@
 # Slinky 🐍
 Guide Slinky across an orchard to munch on illustrated fruits in this lightweight browser Snake game.
 
-The game (titled **Snacky Snake** on screen) is a cute snake game for phone and PC. Eat randomly spawning fruit (apples, strawberries, bananas, watermelons and cherries), grow longer, and get onto the shared scoreboard.
+**Slinky The Snake** is a cute snake game for phone and PC. Eat randomly spawning fruit (apples, strawberries, bananas, watermelons and cherries), grow longer, and get onto the shared scoreboard.
 
 - **Opening page**: short instructions, an animated snake, and a name field (the only thing a player enters).
 - **Game**: 20 × 20 grid, keyboard (arrows / WASD) on PC, swipe or on-screen arrows on phones.

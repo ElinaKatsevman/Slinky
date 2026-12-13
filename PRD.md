@@ -1,7 +1,7 @@
-# PRD: Snacky Snake
+# PRD: Slinky The Snake
 
 ## 1. Overview
-Snacky Snake is a cute, grid-based snake game that runs in the browser on both phones and computers.
+Slinky The Snake is a cute, grid-based snake game that runs in the browser on both phones and computers.
 A fruit appears at a random empty spot on the grid; the snake grows by one segment every time it eats one.
 Players enter only their name, and their scores are saved to a shared online scoreboard (Firebase).
 

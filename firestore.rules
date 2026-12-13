@@ -1,6 +1,6 @@
 rules_version = '2';
 
-// Snacky Snake scoreboard.
+// Slinky The Snake scoreboard.
 // Each game adds one document to /scores: { name, score, createdAt }. Nothing else is stored.
 service cloud.firestore {
   match /databases/{database}/documents {

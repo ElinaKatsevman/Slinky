@@ -1,6 +1,6 @@
 # CLAUDE.md
 
-Standing instructions for AI coding agents working on **Snacky Snake**.
+Standing instructions for AI coding agents working on **Slinky The Snake**.
 
 ## Project
 A cute browser snake game (phone + PC) with a Firebase (Firestore) scoreboard.
