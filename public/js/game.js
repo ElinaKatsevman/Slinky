@@ -4,8 +4,9 @@ import { drawFruit, pickFruitType } from './fruits.js';
 
 export const GRID = 20;
 const MAX_SIZE = 480;
-const BASE_TICK = 125;   // ms per move at the start (8/s)
-const MIN_TICK = 75;
+const BASE_TICK = 200;   // ms per move at the start (5 moves/s), gentle for beginners
+const SPEEDUP = 8;       // ms faster every 5 fruits
+const MIN_TICK = 75;     // top speed
 const READY_MS = 900;
 const OVER_DELAY = 1300; // pause on "Game over" before the scoreboard
 
@@ -77,7 +78,7 @@ export function createGame(els, hooks) {
   }
 
   function tickMs() {
-    return Math.max(MIN_TICK, BASE_TICK - Math.floor(score / 5) * 5);
+    return Math.max(MIN_TICK, BASE_TICK - Math.floor(score / 5) * SPEEDUP);
   }
 
   function step() {

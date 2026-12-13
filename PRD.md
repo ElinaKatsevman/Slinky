@@ -29,7 +29,7 @@ Casual players (e.g. classmates, friends) playing on a phone (touch) or a comput
 
 ### 5.2 Game
 - 20 × 20 grid. The snake starts with 3 segments in the middle, moving right.
-- Moves about 8 steps per second, speeding up slightly every 5 fruits (minimum 75 ms per step).
+- Starts slow and beginner-friendly: 5 steps per second (200 ms per step). Every 5 fruits it gets 8 ms faster, up to a top speed of 75 ms per step (about 13 per second).
 - **Fruit spawn**: a random *empty* cell (never on the snake). If no empty cell is left, the player wins.
 - **Fruit type**: chosen at random each spawn from apple, strawberry, banana, watermelon and cherries, never the same type twice in a row. Fruits are drawn on the canvas (no image files).
 - **Eating**: +1 score and the snake grows by one segment.
