@@ -31,8 +31,8 @@ Open http://localhost:5173.
 
 ## Firebase
 1. Put your web app config in `public/js/firebase-config.js`.
-2. Install the CLI once: `npm install -g firebase-tools`, then `firebase login`.
-3. Link the project: `firebase use --add` (choose your project).
+2. Install the CLI once: `npm install -g firebase-tools@13` (version 13 works with Node 18), then `firebase login`.
+3. The project is already linked in `.firebaserc` (slinky-c574b).
 4. Deploy rules and the game: `firebase deploy`.
 
 The game is then live at `https://<your-project-id>.web.app`.
